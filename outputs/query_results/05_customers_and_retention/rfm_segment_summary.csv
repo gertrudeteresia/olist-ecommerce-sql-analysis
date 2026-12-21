@@ -1,0 +1,8 @@
+segment,customers,pct_of_customers,revenue,pct_revenue,avg_spend,avg_orders,avg_days_since_last_order
+At-risk high-value,21073,22.2,5663457.0,42.0,268.75,1.0,386.0
+New high-value,14726,15.5,3945349.0,29.2,267.92,1.0,141.0
+Hibernating,22950,24.2,1280928.0,9.5,55.81,1.0,445.0
+New customer,22027,23.2,1225512.0,9.1,55.64,1.0,139.0
+Other one-time,11320,11.9,628687.0,4.7,55.54,1.0,269.0
+Loyal repeat,1857,2.0,495008.0,3.7,266.56,2.13,181.0
+Lapsed repeat,1030,1.1,255460.0,1.9,248.02,2.08,432.0

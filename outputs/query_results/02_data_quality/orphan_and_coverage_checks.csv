@@ -1,0 +1,8 @@
+check_name,n
+order_items without a matching order,0
+orders without any item,775
+orders without any payment,1
+delivered orders without a review,646
+order_items with unknown product,0
+products with no category,610
+product categories missing an English translation,2

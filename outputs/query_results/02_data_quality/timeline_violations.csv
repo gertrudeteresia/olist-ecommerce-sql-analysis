@@ -1,0 +1,5 @@
+check_name,orders
+delivered before purchase,0
+approved before purchase,0
+delivered to customer before handed to carrier,23
+estimated delivery before purchase,0

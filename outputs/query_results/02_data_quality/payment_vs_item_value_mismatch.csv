@@ -1,0 +1,4 @@
+payment_check,orders,pct_of_orders
+matches (within 1 BRL),98416,99.75
+paid more than items + freight,232,0.24
+paid less than items + freight,17,0.02

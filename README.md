@@ -74,9 +74,9 @@ olist-sql-analysis/
 │   ├── query_results/         # one CSV per query
 │   └── figures/               # charts used in this README
 ├── docs/
-│   ├── project_plan.md        # objectives, questions, metric definitions, schedule
+│   ├── data_quality.md        # 
 │   └── findings.md            # full findings and recommendations
-└── tests/smoke_test.py        # checks the pipeline runs end to end
+└─
 ```
 
 ## How to reproduce
