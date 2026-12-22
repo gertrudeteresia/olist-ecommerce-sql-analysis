@@ -74,7 +74,7 @@ CREATE TABLE payments (
 CREATE TABLE reviews (
     review_id TEXT,
     order_id TEXT REFERENCES orders(order_id),
-    reviqew_score INTEGER,
+    review_score INTEGER,
     review_comment_title TEXT,
     review_comment_message TEXT,
     review_creation_date TEXT,
@@ -87,4 +87,4 @@ CREATE INDEX idx_items_order ON order_items(order_id);
 CREATE INDEX idx_items_seller      ON order_items(seller_id);
 CREATE INDEX idx_items_product     ON order_items(product_id);
 CREATE INDEX idx_reviews_order     ON reviews(order_id);
-CREATE INDEX idx_customers_unique  ON customers(customer_unique_id);q
+CREATE INDEX idx_customers_unique  ON customers(customer_unique_id);
